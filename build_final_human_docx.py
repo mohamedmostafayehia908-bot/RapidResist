@@ -709,7 +709,7 @@ def build_final_docx():
     ])
     add_body_p(doc, [
         ("Data and Code Availability: ", True),
-        "All numerical results, tables, and plots presented in Sections III–V were produced using two deterministic Python scripts: rapid_resist_sim.py (seed = 42, producing sim_results.json) and sensitivity_check.py. Full simulation code, ESP32 MicroPython acquisition firmware, and circuit diagrams are prepared for archival release (version 1.0) at: https://github.com/<your-username>/RapidResist (update with your live GitHub/Zenodo link prior to submission)."
+        "All numerical results, tables, and plots presented in Sections III–V were produced using two deterministic Python scripts: rapid_resist_sim.py (seed = 42, producing sim_results.json) and sensitivity_check.py. Full simulation code, ESP32 MicroPython acquisition firmware documentation, figures, and manuscript files are publicly archived (release v1.0) at: https://github.com/mohamedmostafayehia908-bot/RapidResist."
     ])
 
     # ---------------- REFERENCES ----------------
