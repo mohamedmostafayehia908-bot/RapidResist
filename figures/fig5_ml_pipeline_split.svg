@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 390" width="1000" height="390" style="background:#FFFFFF;font-family:Segoe UI, Arial, Helvetica, sans-serif;">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1E2A4A"/>
+    </marker>
+  </defs>
+
+  <text x="500.0" y="28" text-anchor="middle" font-size="16.5" font-weight="700" fill="#1E2A4A">Figure 2. Modular Signal-Processing Pipeline &amp; Leakage-Free Run-Level Validation Split</text>
+
+  <!-- TOP: Pipeline -->
+  <rect x="25" y="48" width="950" height="142" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="45" y="72" font-size="13" font-weight="700" fill="#1E2A4A">(A) Modular Acquisition-to-Classification Pipeline</text>
+
+  <!-- Stage 1 -->
+  <rect x="45" y="88" width="190" height="82" rx="8" fill="#1E2A4A"/>
+  <text x="140" y="113" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">1. On-Device Acquisition</text>
+  <text x="140" y="132" text-anchor="middle" font-size="10.5" fill="#CBD5E1">BPW34 → LM358 → ESP32</text>
+  <text x="140" y="149" text-anchor="middle" font-size="10.5" fill="#CBD5E1">8 Ch + DS18B20 + DHT22</text>
+
+  <!-- Stage 2 -->
+  <rect x="275" y="88" width="215" height="82" rx="8" fill="#4A6FA5"/>
+  <text x="382" y="113" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">2. Python Preprocessing</text>
+  <text x="382" y="132" text-anchor="middle" font-size="10.5" fill="#E2E8F0">Temp. comp. &amp; smoothing</text>
+  <text x="382" y="149" text-anchor="middle" font-size="10.5" fill="#E2E8F0">Blank sub. + 5 early features</text>
+
+  <!-- Stage 3 -->
+  <rect x="530" y="88" width="205" height="82" rx="8" fill="#2A7F62"/>
+  <text x="632" y="113" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">3. ML Classification</text>
+  <text x="632" y="132" text-anchor="middle" font-size="10.5" fill="#D1FAE5">Random Forest (60-min input)</text>
+  <text x="632" y="149" text-anchor="middle" font-size="10.5" fill="#D1FAE5">Benchmarked vs. SVM/LR/SI</text>
+
+  <!-- Stage 4 -->
+  <rect x="775" y="88" width="180" height="82" rx="8" fill="#FFFFFF" stroke="#C83E4D" stroke-width="2.2"/>
+  <text x="865" y="114" text-anchor="middle" font-size="12.5" font-weight="700" fill="#C83E4D">4. AST Decision</text>
+  <text x="865" y="136" text-anchor="middle" font-size="11.5" font-weight="700" fill="#C83E4D">Resistant</text>
+  <text x="865" y="154" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2A7F62">or Sensitive</text>
+
+  <!-- Arrows -->
+  <line x1="235" y1="129" x2="271" y2="129" stroke="#1E2A4A" stroke-width="2.2" marker-end="url(#arr)"/>
+  <line x1="490" y1="129" x2="526" y2="129" stroke="#1E2A4A" stroke-width="2.2" marker-end="url(#arr)"/>
+  <line x1="735" y1="129" x2="771" y2="129" stroke="#1E2A4A" stroke-width="2.2" marker-end="url(#arr)"/>
+
+  <!-- BOTTOM: Leakage-Free Group Split -->
+  <rect x="25" y="208" width="950" height="162" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="45" y="232" font-size="13" font-weight="700" fill="#1E2A4A">(B) Leakage-Free Run-Level Data Partitioning (80/20 Stratified GroupShuffleSplit)</text>
+
+  <!-- Dataset total bar -->
+  <rect x="45" y="248" width="210" height="98" rx="8" fill="#EEF2F7" stroke="#1E2A4A" stroke-width="1.5"/>
+  <text x="150" y="276" text-anchor="middle" font-size="13" font-weight="700" fill="#1E2A4A">834 Simulated Runs</text>
+  <text x="150" y="297" text-anchor="middle" font-size="11.5" fill="#1A202C">5,004 Treated Tubes</text>
+  <text x="150" y="317" text-anchor="middle" font-size="10.5" fill="#4A5568">(6 replicates per run stay</text>
+  <text x="150" y="331" text-anchor="middle" font-size="10.5" fill="#4A5568">strictly in the same split)</text>
+
+  <!-- Arrow to Train/Test -->
+  <line x1="255" y1="297" x2="295" y2="297" stroke="#1E2A4A" stroke-width="2.2" marker-end="url(#arr)"/>
+
+  <!-- Training block (80%) -->
+  <rect x="300" y="248" width="445" height="98" rx="8" fill="#EBF4FF" stroke="#4A6FA5" stroke-width="2"/>
+  <text x="522" y="274" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1E2A4A">TRAINING SET — 80% (667 Runs / 4,002 Tubes)</text>
+  <text x="522" y="297" text-anchor="middle" font-size="11.5" fill="#1A202C">Hyperparameter Grid Search + 5-Fold GroupKFold Cross-Validation</text>
+  <text x="522" y="319" text-anchor="middle" font-size="10.5" fill="#4A5568">Zero replicate overlap across CV folds • Model refit on full training set</text>
+
+  <!-- Test block (20%) -->
+  <rect x="760" y="248" width="195" height="98" rx="8" fill="#FEF2F2" stroke="#C83E4D" stroke-width="2"/>
+  <text x="857" y="274" text-anchor="middle" font-size="13" font-weight="700" fill="#C83E4D">HELD-OUT TEST — 20%</text>
+  <text x="857" y="296" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1A202C">167 Unseen Runs</text>
+  <text x="857" y="314" text-anchor="middle" font-size="11" fill="#1A202C">(1,002 Tubes)</text>
+  <text x="857" y="333" text-anchor="middle" font-size="10.5" fill="#4A5568">Evaluated once at end</text>
+</svg>

@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 620" width="1050" height="620" style="background:#FFFFFF;font-family:Segoe UI, Arial, Helvetica, sans-serif;">
+  <text x="525.0" y="30" text-anchor="middle" font-size="17" font-weight="700" fill="#1E2A4A">Figure 5. Classification Confusion Matrices (60 min, n = 1,002) &amp; Random Forest Feature Importance</text>
+  <rect x="42" y="54" width="310" height="252" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="197" y="78" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1E2A4A">(A) Random Forest</text>
+  <text x="197" y="96" text-anchor="middle" font-size="11" fill="#4A5568">Acc: 93.5% | AUC: 0.986</text>
+  <rect x="140" y="116" width="88" height="68" fill="#1E2A4A" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="184.0" y="150" text-anchor="middle" font-size="20" font-weight="700" fill="#FFFFFF">575</text>
+  <text x="184.0" y="168" text-anchor="middle" font-size="10" fill="#CBD5E1">TN (95.2%)</text>
+  <rect x="228" y="116" width="88" height="68" fill="#E2E8F0" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="272.0" y="150" text-anchor="middle" font-size="20" font-weight="700" fill="#1A202C">29</text>
+  <text x="272.0" y="168" text-anchor="middle" font-size="10" fill="#4A5568">FP (4.8%)</text>
+  <rect x="140" y="184" width="88" height="68" fill="#FADBD8" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="184.0" y="218" text-anchor="middle" font-size="20" font-weight="700" fill="#C83E4D">36</text>
+  <text x="184.0" y="236" text-anchor="middle" font-size="10" fill="#C83E4D">FN (9.0%)</text>
+  <rect x="228" y="184" width="88" height="68" fill="#2A7F62" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="272.0" y="218" text-anchor="middle" font-size="20" font-weight="700" fill="#FFFFFF">362</text>
+  <text x="272.0" y="236" text-anchor="middle" font-size="10" fill="#D1FAE5">TP (91.0%)</text>
+  <text x="132" y="154" text-anchor="end" font-size="11" font-weight="600" fill="#1A202C">Sensitive</text>
+  <text x="132" y="222" text-anchor="end" font-size="11" font-weight="600" fill="#1A202C">Resistant</text>
+  <text x="184.0" y="270" text-anchor="middle" font-size="11" font-weight="600" fill="#1A202C">Sensitive</text>
+  <text x="272.0" y="270" text-anchor="middle" font-size="11" font-weight="600" fill="#1A202C">Resistant</text>
+  <text x="228" y="288" text-anchor="middle" font-size="10.5" fill="#4A5568">Predicted Label</text>
+  <text x="64" y="184" text-anchor="middle" font-size="10.5" fill="#4A5568" transform="rotate(-90, 64, 184)">True Label</text>
+  <rect x="378" y="54" width="310" height="252" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="533" y="78" text-anchor="middle" font-size="13.5" font-weight="700" fill="#4A6FA5">(B) SVM (RBF)</text>
+  <text x="533" y="96" text-anchor="middle" font-size="11" fill="#4A5568">Acc: 92.5% | AUC: 0.983</text>
+  <rect x="476" y="116" width="88" height="68" fill="#1E2A4A" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="520.0" y="150" text-anchor="middle" font-size="20" font-weight="700" fill="#FFFFFF">578</text>
+  <text x="520.0" y="168" text-anchor="middle" font-size="10" fill="#CBD5E1">TN (95.7%)</text>
+  <rect x="564" y="116" width="88" height="68" fill="#E2E8F0" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="608.0" y="150" text-anchor="middle" font-size="20" font-weight="700" fill="#1A202C">26</text>
+  <text x="608.0" y="168" text-anchor="middle" font-size="10" fill="#4A5568">FP (4.3%)</text>
+  <rect x="476" y="184" width="88" height="68" fill="#FADBD8" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="520.0" y="218" text-anchor="middle" font-size="20" font-weight="700" fill="#C83E4D">49</text>
+  <text x="520.0" y="236" text-anchor="middle" font-size="10" fill="#C83E4D">FN (12.3%)</text>
+  <rect x="564" y="184" width="88" height="68" fill="#2A7F62" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="608.0" y="218" text-anchor="middle" font-size="20" font-weight="700" fill="#FFFFFF">349</text>
+  <text x="608.0" y="236" text-anchor="middle" font-size="10" fill="#D1FAE5">TP (87.7%)</text>
+  <text x="468" y="154" text-anchor="end" font-size="11" font-weight="600" fill="#1A202C">Sensitive</text>
+  <text x="468" y="222" text-anchor="end" font-size="11" font-weight="600" fill="#1A202C">Resistant</text>
+  <text x="520.0" y="270" text-anchor="middle" font-size="11" font-weight="600" fill="#1A202C">Sensitive</text>
+  <text x="608.0" y="270" text-anchor="middle" font-size="11" font-weight="600" fill="#1A202C">Resistant</text>
+  <text x="564" y="288" text-anchor="middle" font-size="10.5" fill="#4A5568">Predicted Label</text>
+  <text x="400" y="184" text-anchor="middle" font-size="10.5" fill="#4A5568" transform="rotate(-90, 400, 184)">True Label</text>
+  <rect x="714" y="54" width="310" height="252" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="869" y="78" text-anchor="middle" font-size="13.5" font-weight="700" fill="#D9822B">(C) Logistic Regression</text>
+  <text x="869" y="96" text-anchor="middle" font-size="11" fill="#4A5568">Acc: 92.3% | AUC: 0.985</text>
+  <rect x="812" y="116" width="88" height="68" fill="#1E2A4A" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="856.0" y="150" text-anchor="middle" font-size="20" font-weight="700" fill="#FFFFFF">580</text>
+  <text x="856.0" y="168" text-anchor="middle" font-size="10" fill="#CBD5E1">TN (96.0%)</text>
+  <rect x="900" y="116" width="88" height="68" fill="#E2E8F0" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="944.0" y="150" text-anchor="middle" font-size="20" font-weight="700" fill="#1A202C">24</text>
+  <text x="944.0" y="168" text-anchor="middle" font-size="10" fill="#4A5568">FP (4.0%)</text>
+  <rect x="812" y="184" width="88" height="68" fill="#FADBD8" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="856.0" y="218" text-anchor="middle" font-size="20" font-weight="700" fill="#C83E4D">53</text>
+  <text x="856.0" y="236" text-anchor="middle" font-size="10" fill="#C83E4D">FN (13.3%)</text>
+  <rect x="900" y="184" width="88" height="68" fill="#2A7F62" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="944.0" y="218" text-anchor="middle" font-size="20" font-weight="700" fill="#FFFFFF">345</text>
+  <text x="944.0" y="236" text-anchor="middle" font-size="10" fill="#D1FAE5">TP (86.7%)</text>
+  <text x="804" y="154" text-anchor="end" font-size="11" font-weight="600" fill="#1A202C">Sensitive</text>
+  <text x="804" y="222" text-anchor="end" font-size="11" font-weight="600" fill="#1A202C">Resistant</text>
+  <text x="856.0" y="270" text-anchor="middle" font-size="11" font-weight="600" fill="#1A202C">Sensitive</text>
+  <text x="944.0" y="270" text-anchor="middle" font-size="11" font-weight="600" fill="#1A202C">Resistant</text>
+  <text x="900" y="288" text-anchor="middle" font-size="10.5" fill="#4A5568">Predicted Label</text>
+  <text x="736" y="184" text-anchor="middle" font-size="10.5" fill="#4A5568" transform="rotate(-90, 736, 184)">True Label</text>
+
+  <rect x="42" y="324" width="982" height="272" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="64" y="352" font-size="14" font-weight="700" fill="#1E2A4A">(D) Random Forest Feature Importance (60-Minute Early-Detection Window)</text>
+  <line x1="265.0" y1="368" x2="265.0" y2="558" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="265.0" y="578" text-anchor="middle" font-size="11" fill="#4A5568">0%</text>
+  <line x1="377.0" y1="368" x2="377.0" y2="558" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="377.0" y="578" text-anchor="middle" font-size="11" fill="#4A5568">10%</text>
+  <line x1="489.0" y1="368" x2="489.0" y2="558" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="489.0" y="578" text-anchor="middle" font-size="11" fill="#4A5568">20%</text>
+  <line x1="601.0" y1="368" x2="601.0" y2="558" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="601.0" y="578" text-anchor="middle" font-size="11" fill="#4A5568">30%</text>
+  <line x1="713.0" y1="368" x2="713.0" y2="558" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="713.0" y="578" text-anchor="middle" font-size="11" fill="#4A5568">40%</text>
+  <line x1="825.0" y1="368" x2="825.0" y2="558" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="825.0" y="578" text-anchor="middle" font-size="11" fill="#4A5568">50%</text>
+  <text x="251" y="392" text-anchor="end" font-size="12" font-weight="600" fill="#1A202C">OD slope (last 20 min)</text>
+  <rect x="265" y="374" width="491.7" height="26" rx="4" fill="#1E2A4A"/>
+  <text x="766.7" y="392" font-size="12" font-weight="700" fill="#1E2A4A">43.9%</text>
+  <text x="251" y="430" text-anchor="end" font-size="12" font-weight="600" fill="#1A202C">Susceptibility Index, SI(t)</text>
+  <rect x="265" y="412" width="353.9" height="26" rx="4" fill="#4A6FA5"/>
+  <text x="628.9" y="430" font-size="12" font-weight="700" fill="#4A6FA5">31.6%</text>
+  <text x="251" y="468" text-anchor="end" font-size="12" font-weight="600" fill="#1A202C">Net OD rise (0–60 min)</text>
+  <rect x="265" y="450" width="183.7" height="26" rx="4" fill="#2A7F62"/>
+  <text x="458.7" y="468" font-size="12" font-weight="700" fill="#2A7F62">16.4%</text>
+  <text x="251" y="506" text-anchor="end" font-size="12" font-weight="600" fill="#1A202C">Time-to-threshold</text>
+  <rect x="265" y="488" width="72.8" height="26" rx="4" fill="#D9822B"/>
+  <text x="347.8" y="506" font-size="12" font-weight="700" fill="#D9822B">6.5%</text>
+  <text x="251" y="544" text-anchor="end" font-size="12" font-weight="600" fill="#1A202C">Mean temperature</text>
+  <rect x="265" y="526" width="16.8" height="26" rx="4" fill="#6C7A89"/>
+  <text x="291.8" y="544" font-size="12" font-weight="700" fill="#6C7A89">1.5%</text>
+
+  <rect x="855" y="380" width="150" height="100" rx="7" fill="#FFFFFF" stroke="#1E2A4A" stroke-width="1.5"/>
+  <text x="930" y="408" text-anchor="middle" font-size="22" font-weight="800" fill="#1E2A4A">75.5%</text>
+  <text x="930" y="428" text-anchor="middle" font-size="11" font-weight="600" fill="#1A202C">Combined weight of</text>
+  <text x="930" y="444" text-anchor="middle" font-size="11" fill="#4A5568">OD slope + SI(t)</text>
+  <text x="930" y="466" text-anchor="middle" font-size="10.5" font-weight="600" fill="#2A7F62">Temp. drift only 1.5%</text>
+</svg>

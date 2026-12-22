@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+~$*.docx
+RapidResist_Publication_Ready.docx
+build_docx.py
+generate_figures.py
+RapidResist_Manuscript.md
